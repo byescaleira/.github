@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Private help
+    url: mailto:support@byescaleira.com
+    about: Your account, a purchase or your data. Answered by e-mail.
+  - name: Security report
+    url: https://github.com/byescaleira/.github/blob/main/SECURITY.md
+    about: Do not open a public issue. Follow the security policy.
